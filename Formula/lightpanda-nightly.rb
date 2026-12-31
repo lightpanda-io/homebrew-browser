@@ -1,7 +1,7 @@
 class LightpandaNightly < Formula
   desc "Headless browser for AI agents and automation (nightly build)"
   homepage "https://github.com/lightpanda-io/browser"
-  version "2026.12.30.042302"
+  version "2026.12.31.024057"
 
   livecheck do
     url "https://api.github.com/repos/lightpanda-io/browser/releases/tags/nightly"
@@ -14,20 +14,20 @@ class LightpandaNightly < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/lightpanda-io/browser/releases/download/nightly/lightpanda-aarch64-macos"
-      sha256 "d427ef7e55fb6c115a01a41c708ca50c992492ac9c7b8b32c99e0f022f3b4397"
+      sha256 "237b0297d9500ece1464ec7736f388cb4d553df14b4077f27611200c93ba9ea7"
     else
       url "https://github.com/lightpanda-io/browser/releases/download/nightly/lightpanda-x86_64-macos"
-      sha256 "e42f6e0e7c406ae043511b2c242c54a1e0fcb356839061c2f3023e0ade34d039"
+      sha256 "71206edbd5d5d9a42f30412c99f568876ee5165050e4653b2145d79182183997"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/lightpanda-io/browser/releases/download/nightly/lightpanda-aarch64-linux"
-      sha256 "7ec32999d052a195f05c9c32c1ce9dadfec5aef76ef9dc27df996c8ad6a6facd"
+      sha256 "4ecb4f3325ada82444de8c2072878f68bd9032110f965999d23460a874ee5bdc"
     else
       url "https://github.com/lightpanda-io/browser/releases/download/nightly/lightpanda-x86_64-linux"
-      sha256 "6b6f87b8a36292f4b5dc1de591ddc17fb18d221b0c864ff79a071f029d39e18e"
+      sha256 "9ddb60bed556cb96c821a8c02517165db75ba127e327a3630a6fc9c95e9218ad"
     end
   end
 
