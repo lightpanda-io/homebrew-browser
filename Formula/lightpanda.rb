@@ -1,7 +1,7 @@
 class Lightpanda < Formula
   desc "Headless browser for AI agents and automation"
   homepage "https://github.com/lightpanda-io/browser"
-  version "1.0.9"
+  version "1.0.12"
   # Older versions of this formula used nightly dates (e.g. 2026.10.14) as version.
   # The scheme bump makes tagged versions newer than those dates.
   version_scheme 1
@@ -14,20 +14,20 @@ class Lightpanda < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/lightpanda-io/browser/releases/download/#{version}/lightpanda-aarch64-macos"
-      sha256 "89eae2ee0520f6b0c80519ba2fe3eb1395c52d80c1e41d6265cf3953943bf5a8"
+      sha256 "4d7687c0ef47dc4e3c14dec19c205551056e89fdd947908d7e1445c4c3f409ec"
     else
       url "https://github.com/lightpanda-io/browser/releases/download/#{version}/lightpanda-x86_64-macos"
-      sha256 "314ceb50d58f677ca021f77cb9d7568a1dab70393d68790eb8e52384a345bb64"
+      sha256 "e10a8b5ce7ed77fb02b0061bdda01a614752b8ac3c79b486b7883c6529a0f610"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/lightpanda-io/browser/releases/download/#{version}/lightpanda-aarch64-linux"
-      sha256 "af6c0a208abc64420b9d328e7eda5cf5da8e46d61862a74a4358b2368859a6b5"
+      sha256 "5f2032e915e9793f12a0c197d60e78853784061b4fd1913f0ea212ad4c07b274"
     else
       url "https://github.com/lightpanda-io/browser/releases/download/#{version}/lightpanda-x86_64-linux"
-      sha256 "539417b087307056f3291b0792bfc4e50bec3cb408415b1fbc9af8ad66d58b06"
+      sha256 "a7b96c2317f02e88c268587a1907834b88dcb89705d402bdd8928620202cb060"
     end
   end
 
